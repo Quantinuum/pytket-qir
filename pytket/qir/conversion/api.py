@@ -83,8 +83,6 @@ def pytket_to_qir(  # noqa: PLR0912, PLR0913, PLR0917, RET503
     :param circ: given circuit
     :param name: name for the qir module created
     :param qir_format: format of the generated qir, default value is binary
-    :param wfh: wasm file handler used when creating the circuit.
-      Only needed when there are wasm calls in the circuit.
     :param int_type: size of each integer, allowed value 32 and 64
     :param cut_pytket_register: breaks up the internal scratch bit registers
       into smaller registers, default value false
